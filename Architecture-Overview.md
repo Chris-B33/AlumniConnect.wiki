@@ -9,13 +9,13 @@ AlumniConnect adopts a hybrid architectural model, combining:
 This design reflects structured trade-off analysis performed as part of the CS4135 Software Architectures module.
 
 ## Why Microservices?
-### Advantages:
+### Advantages
 - Independent service scaling
 - Clear domain isolation
 - Explicit service boundaries
 - Independent deployment potential
 
-### Trade-offs:
+### Trade-offs
 - Increased infrastructure complexity
 - Inter-service communication overhead
 - Gateway configuration requirements
