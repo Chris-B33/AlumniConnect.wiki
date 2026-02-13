@@ -1,5 +1,4 @@
 # CS4135 – Software Architectures
-University of Limerick
 
 ## Project Overview
 
