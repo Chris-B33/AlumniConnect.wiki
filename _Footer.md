@@ -1,5 +1,4 @@
 ### Wiki Structure
-
 - Architecture Overview
 - Backend Architecture
 - Frontend Architecture
